@@ -1,0 +1,3 @@
+firmware/monitoring_udara/secrets.h
+*.log
+.DS_Store
